@@ -1,6 +1,6 @@
 'use client'
 
-import { Palette, Github, Menu, X } from 'lucide-react'
+import { Palette, Code, Menu, X } from 'lucide-react'
 import { useState } from 'react'
 import { useStore } from '@/lib/store'
 import { cn } from '@/lib/utils'
@@ -64,7 +64,7 @@ export function Header({ onToggleSidebar, sidebarOpen }: HeaderProps) {
             rel="noopener noreferrer"
             className="p-2 hover:bg-dark-700 rounded-lg transition-colors"
           >
-            <Github className="w-5 h-5" />
+            <Code className="w-5 h-5" />
           </a>
         </div>
       </div>
